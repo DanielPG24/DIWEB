@@ -1,0 +1,112 @@
+
+:root {
+    --color-principal: #263746;
+    --color-secundario: #fca311;
+    --color-fondo: #f2f2f2;
+    --espaciado: 20px;
+}
+
+/* Modelo de cajas */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo);
+    margin: 0;
+    color: #333;
+}
+
+/* Cabecera */
+header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: var(--espaciado);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Contenido principal */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Servicios */
+.servicios {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.tarjeta {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin: 0;
+    vertical-align: top;
+}
+
+/* Precio */
+.precio {
+    display: block;
+    color: var(--color-secundario);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Formulario de contacto */
+.contacto {
+    background-color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--color-secundario);
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--color-principal);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Diseño adaptable */
+@media (max-width: 700px) {
+    .servicios {
+        flex-direction: column;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+}
+
+

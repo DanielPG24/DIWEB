@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Tarjeta principal */
+.tarjeta {
+    position: relative;
+    width: 320px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Zona visual */
+.imagen {
+    position: relative;
+    height: 220px;
+    background-color: #dce8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Producto */
+.producto {
+    font-size: 80px;
+    z-index: 1;
+}
+
+/* Etiqueta oferta */
+.oferta {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    z-index: 3;
+}
+
+/* Icono favorito */
+.favorito {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    color: red;
+    font-size: 28px;
+    z-index: 2;
+}
+
+/* Contenido */
+.contenido {
+    padding: 20px;
+}
+
+.contenido h2 {
+    margin-top: 0;
+    color: #263746;
+}
+
+.contenido p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Precio */
+.precio {
+    display: block;
+    color: #fca311;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #263746;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fca311;
+}

@@ -1,0 +1,118 @@
+
+/* Importación de tipografía */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F1F5F9;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Cabecera */
+header {
+    background: linear-gradient(135deg, #1E3A5F, #0284C7);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+    color: #E0F2FE;
+}
+
+/* Contenido principal */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Tarjetas */
+.tarjeta {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.08);
+}
+
+/* Títulos */
+.tarjeta h2 {
+    color: #1E3A5F;
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+.tarjeta h3 {
+    color: #0284C7;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Párrafos */
+.tarjeta p {
+    font-size: 16px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+/* Texto justificado */
+.texto-justificado {
+    text-align: justify;
+}
+
+/* Botón */
+.boton {
+    display: inline-block;
+    background-color: #0284C7;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #1E3A5F;
+}
+
+/* Pie de página */
+footer {
+    background-color: #1E293B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .tarjeta {
+        padding: 20px;
+    }
+
+    .tarjeta h2 {
+        font-size: 22px;
+    }
+}

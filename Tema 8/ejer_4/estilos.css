@@ -1,0 +1,157 @@
+
+/* ESTILOS GENERALES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 1. MENÚ HORIZONTAL */
+.menu {
+    background-color: #222;
+    padding: 15px;
+}
+
+.menu ul {
+    list-style: none; /* Elimina las viñetas */
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 18px;
+    display: block;
+    border-radius: 6px;
+}
+
+/* 2. ESTADOS DE LOS ENLACES */
+
+/* Estado normal */
+.menu a:link {
+    color: white;
+}
+
+/* Enlace visitado */
+.menu a:visited {
+    color: #c4b5fd;
+}
+
+/* Al pasar el ratón */
+.menu a:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Al hacer clic */
+.menu a:active {
+    background-color: #1e40af;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* 3. FORMULARIO */
+.formulario {
+    background-color: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h2 {
+    margin-bottom: 25px;
+}
+
+/* Etiquetas */
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Campos */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* 4. ESTADO FOCUS */
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border: 2px solid #2563eb;
+    background-color: #eff6ff;
+}
+
+/* 5. CHECKBOX Y CHECKED */
+.aceptar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.aceptar input {
+    accent-color: #2563eb;
+}
+
+.aceptar label {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* Cuando está seleccionado */
+.aceptar input:checked {
+    outline: 2px solid #93c5fd;
+}
+
+/* 6. BOTONES */
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Hover del botón */
+button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+/* 7. ESTADO DISABLED */
+button:disabled {
+    background-color: #999;
+    color: #eee;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
